@@ -12,6 +12,8 @@ Repositório destinado às atividades e exercícios da disciplina **Banco de Dad
 * TRIGGER
 * INDEX
 * Modelagem de banco de dados
+* CRUD em python
+
 
 ## Curso
 
